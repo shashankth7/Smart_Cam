@@ -75,7 +75,7 @@ The application stores recognized face embeddings under `model/face_DB/<person_n
 Example `.env`:
 
 ```env
-RTSP_URL=rtsp://admin:password@192.168.1.48:5543/live/channel1
+RTSP_URL=rtsp://admin:password@<IP_ADDRESS>:5543/live/channel1
 # or
 VIDEO_FILE_PATH=/path/to/video.mp4
 USE_VIDEO_FILE=True
