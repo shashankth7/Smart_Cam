@@ -1,6 +1,8 @@
 from ultralytics import YOLO
-import config
+from config.config_loader import Config
 import torch
+
+config = Config()
 
 device = "mps" if torch.backends.mps.is_available() else "cpu"
 

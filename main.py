@@ -1,11 +1,13 @@
 import cv2
-import config
+from config.config_loader import Config
 
 from detection.yolo_detector import YOLODetector
 from tracking.tracker import Tracker
 from face.face_db import FaceDB
 from face.face_recognizer import FaceRecognizer
 from utils.image_utils import safe_crop
+
+config = Config()
 
 # INIT
 detector = YOLODetector()

@@ -2,7 +2,9 @@ import os
 import pickle
 import cv2
 import face_recognition
-import config
+from config.config_loader import Config
+
+config = Config()
 
 class FaceDB:
     def __init__(self):
