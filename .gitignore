@@ -1,0 +1,6 @@
+model
+.DS_Store
+*.pyc
+*.pkl
+OLD
+__pycache__
