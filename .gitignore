@@ -4,3 +4,4 @@ model
 *.pkl
 OLD
 __pycache__
+config.py

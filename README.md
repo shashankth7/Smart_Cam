@@ -63,6 +63,21 @@ Controls while running:
 
 The application stores recognized face encodings under `model/face_DB/<person_name>/`. Each person gets a `.pkl` file with their face encodings and saved sample images.
 
+## config.py
+'''bash
+RTSP_URL = "<CAMERA_URL>"
+
+YOLO_MODEL_PATH = "./model/yolo/yolov8n.pt"
+
+FACE_DB_DIR = "./model/face_DB"
+
+FRAME_SKIP = 5
+CONF_THRESHOLD = 0.5
+FACE_MATCH_THRESHOLD = 0.5
+FACE_RUN_INTERVAL = 10
+MIN_FACE_SIZE = 120
+'''
+
 ## Notes
 
 - The system is optimized to avoid running face recognition on every frame.
