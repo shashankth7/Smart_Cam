@@ -5,3 +5,5 @@ model
 OLD
 __pycache__
 config.py
+.env
+config/config.local.yaml

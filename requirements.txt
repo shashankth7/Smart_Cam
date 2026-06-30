@@ -4,3 +4,5 @@ numpy<2
 dlib==19.24.2
 face-recognition==1.2.3
 deep_sort_realtime
+python-dotenv
+PyYAML
