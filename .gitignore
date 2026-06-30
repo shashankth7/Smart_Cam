@@ -7,3 +7,5 @@ __pycache__
 config.py
 .env
 config/config.local.yaml
+.venv
+tests
